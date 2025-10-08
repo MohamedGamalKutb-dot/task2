@@ -1,0 +1,174 @@
+/* ------------------------caler--------------- */
+
+.tast1{
+    background-color: rgb(255, 0, 0);
+}
+.tast2{
+    background-color: rgb(208, 22, 189);
+}
+.tast3{
+    background-color: rgb(61, 255, 22);
+}
+.tast4{
+    background-color: rgb(78, 30, 199);
+}
+.tast5{
+    background-color: rgb(175, 232, 4);
+}
+.tast6{
+    background-color: rgb(13, 181, 228);
+}
+/* ------------------------caler--------------- */
+
+/* ------------------------contanr1--------------- */
+img{
+    width: 100%;
+}
+.img{
+    width: 50%;
+    
+}
+.float-right{
+    float: right;
+}
+.float-lift{
+    float: left;
+}
+.contanr1{
+    width: 80%;
+   margin: auto;
+   text-align: center;
+    
+}
+.child-tital{
+    width: 50%;
+    
+}
+.tital{
+    margin-top: 100;
+}
+.but button{
+    margin: 10 10;
+    padding: 10 20;
+    background-color: black;
+    color: white;
+}
+.but1 button{
+    margin: 10 ;
+    padding: 10 20;
+    background-color:white;
+    color: black;
+}
+.clear{
+    clear: both;
+}
+/* ---------------------------contanr1----------------- */
+/* ---------------------------contanr2----------------- */
+
+.contanr2{
+    width: 80%;
+    margin: auto;
+}
+.title-bar{
+    margin-top: 100;
+    text-align: center;
+}
+.card{
+    width: 30.333%;
+    border: 50;
+    padding-left: 11;
+    padding-right: 11;
+
+}
+.imgs{
+    width: 40%;
+    margin: auto;
+}
+.bg-caler1{
+ background-color: rgb(107, 170, 242);
+}
+.bg-caler2{
+ background-color: rgb(94, 255, 166);
+}
+.bg-caler3{
+ background-color: rgb(209, 86, 250);
+}
+div.card{
+    text-align: center;
+}
+.all-cards{
+    margin-bottom: 100;
+}
+/* ---------------------------contanr2----------------- */
+/* ---------------------------contanr3----------------- */
+.contanr3{
+    
+    margin: auto;
+    width: 80%;
+}
+.imgs2{
+    width: 50%;
+}
+.font{
+    margin-top: 30;
+    margin-left: 40;
+}
+
+.tital2{
+    text-align: center;
+}
+/* ---------------------------contanr3----------------- */
+/* ---------------------------contanr4----------------- */
+.contanr4{
+    
+    margin: auto;
+    width: 80%;
+}
+.imgs3{
+    width: 30%;
+    border-radius: 100%;
+}
+.padd-bottom{
+    padding-bottom: 30;
+}
+.padd-top{
+    padding-top: 10;
+}
+/* ---------------------------contanr4----------------- */
+/* ---------------------------contanr5----------------- */
+.contanr5{   
+    margin: auto;
+    width: 80%;
+    background-color: rgb(98, 188, 188);
+}
+.tital-information{
+    margin-top: 10 ;
+    width: 25%;
+    text-align: center;
+}
+/* ---------------------------contanr5----------------- */
+/* ---------------------------contanr6----------------- */
+.contanr6{
+    width: 80%;
+    margin: auto;
+    background-color: beige;
+}
+.from{
+    padding-top: 50;
+    width: 90%;
+    margin: auto;
+}
+.text-title{
+    text-align: center;
+}
+.butt button{
+    margin-top: 20;
+    padding: 10 20;
+    background-color: rgb(2, 7, 7);
+    color: aliceblue;
+    width: 100%;
+}
+.from p {
+    text-align: center;
+}
+/* ---------------------------contanr6----------------- */
